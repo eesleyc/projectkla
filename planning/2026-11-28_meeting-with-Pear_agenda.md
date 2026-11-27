@@ -49,7 +49,7 @@ The surveys are the most time-sensitive item here: on the Nov 11 timeline they s
 - The Schools deck was built for two schools. With Dhamajarinee out, does Dec 14 need its own deck?
 - What gets printed, and who prints it: worksheets, the G1 one-page action plan, the G4 class-guidelines sheet.
 
-**Surveys** (draft: [Program Impact Surveys](https://docs.google.com/document/d/1Uu0G4xT9aiRdpDikg6MTqfUnVxDZRPxcMVlTNiXPKwQ/edit), in the Program evaluation folder)
+**Surveys** (draft: [Thailand Impact Surveys (IRB-90540)](https://docs.google.com/document/d/112NwRf-wmWGnHDPa3l9e7aBGRqBGV-USfqsry93q05c/edit), in the [Program evaluation](https://drive.google.com/drive/folders/1YUPaft3rrx3s467Y42RgiPU2yo_LGtnE) folder; letters and scripts for Pear are in [Site materials for Pear](https://drive.google.com/drive/folders/1dWhAa741geN7j1dbMvDQBE8hLpVj6pgy))
 
 Lijie's proposal: a few generic templates (one for students, one for trainers) used as the same short before-and-after survey at every site, 5–10 minutes each. Ask each site's coordinator whether they can run it before we teach and again after.
 
