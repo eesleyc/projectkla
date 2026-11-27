@@ -6,7 +6,7 @@ November 28, 2026 · Chuck Eesley
 
 Lock the December 14–23 schedule and hand Pear a clear list of what she owns before we arrive on December 13. The biggest change since the schedule was published is that December 14 is open: Dhamajarinee Witthaya School can't host because of midterms.
 
-**Attendees:** Chuck, Lijie, Pear · **Length:** 60 minutes
+**Attendees:** Chuck, Lijie, Pear · **Length:** 60 minutes · **When:** 2:30–3:30 pm · **Where:** 56 Pearce Mitchell Pl., Stanford, CA
 
 ## 1. Schedule, day by day (20 min)
 
@@ -52,6 +52,8 @@ The surveys are the most time-sensitive item here: on the Nov 11 timeline they s
 **Surveys** (draft: [Thailand Impact Surveys (IRB-90540)](https://docs.google.com/document/d/112NwRf-wmWGnHDPa3l9e7aBGRqBGV-USfqsry93q05c/edit), in the [Program evaluation](https://drive.google.com/drive/folders/1YUPaft3rrx3s467Y42RgiPU2yo_LGtnE) folder; letters and scripts for Pear are in [Site materials for Pear](https://drive.google.com/drive/folders/1dWhAa741geN7j1dbMvDQBE8hLpVj6pgy))
 
 Lijie's proposal: a few generic templates (one for students, one for trainers) used as the same short before-and-after survey at every site, 5–10 minutes each. Ask each site's coordinator whether they can run it before we teach and again after.
+
+**If it's too much:** if the surveys or the parental approvals prove too hard to arrange in time, we drop them. We'd still like to track the data and publish something that shows the program's impact, so it's worth trying if it's doable.
 
 - Where things stand: headcounts and grades per site, the Thai translation, and the pilot with 5–10 Thai students.
 - Wat Sa Kaeo is now the only school, so it's the only comparison group. Has it agreed to survey a random set of students who aren't taking part, and what does it need for parent notice and Thailand's data protection law (PDPA)?
