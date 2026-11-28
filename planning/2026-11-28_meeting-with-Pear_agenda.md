@@ -4,11 +4,11 @@ November 28, 2026 · Chuck Eesley
 
 ## Purpose
 
-Lock the December 14–23 schedule and hand Pear a clear list of what she owns before we arrive on December 13. The biggest change since the schedule was published is that December 14 is open: Dhamajarinee Witthaya School can't host because of midterms.
+Lock the December 14–23 schedule, go through every session's content and slides, and hand Pear a clear list of what she owns before we arrive on December 13. The biggest change since the schedule was published is that December 14 is open: Dhamajarinee Witthaya School can't host because of midterms.
 
 **Attendees:** Chuck, Lijie, Pear · **Length:** 60 minutes · **When:** 2:30–3:30 pm · **Where:** 56 Pearce Mitchell Pl., Stanford, CA
 
-## 1. Schedule, day by day (20 min)
+## 1. Schedule, day by day (10 min)
 
 Walk the published [schedule](https://www.zhoueesleyfoundation.com/programs/bangkok/projectkla/schedule/) and leave with every slot confirmed or marked as a known gap. Two items need the most time: what replaces Dec 14, and how Phil fits in when he leaves on the 17th.
 
@@ -22,24 +22,49 @@ Walk the published [schedule](https://www.zhoueesleyfoundation.com/programs/bang
 | Fri Dec 18 | Thu Dau Mot University, Vietnam | Nothing for Pear unless she is coming. |
 | Sat Dec 19 | Fly back to Bangkok | Arrival time. |
 | Sun Dec 20 | G3 (30 AIS Academy fellows) and G4 (30 coding teachers) in parallel, AM; Chulalongkorn E-Club (tentative), PM; Buddharaksa Foundation, evening | Confirm or drop Chulalongkorn. Venue, start time and room setup for G3/G4. |
-| Mon Dec 21 | G1 rounds 1 and 2 (40 managers each); AIS dinner | Phil is gone by then, but the G1 deck is co-taught with him. Did AIS agree to move a session earlier? If not, does Phil join by Zoom or does Chuck teach his parts? |
+| Mon Dec 21 | G1 rounds 1 and 2 (40 managers each); AIS dinner | AIS can't move the session, so Phil won't be there in person, and the G1 deck is co-taught with him. Decide whether Phil joins by Zoom (check his time zone that day) or Chuck teaches his parts. |
 | Tue Dec 22 | Fly to Chiang Rai | Flights and hotel booked? |
 | Wed Dec 23 | Border Patrol Police School Foundation; fly back | Headcount, interpretation, departure time. |
 | Thu Dec 24 | Fly out of Bangkok | |
 
 After the meeting, update the website schedule for Dec 14 and the Chulalongkorn slot.
 
-## 2. AIS workshops (10 min)
+## 2. Session by session: who teaches what, and the slides (25 min)
+
+Go through each session in order, put each person's slides on screen (or their outline if there are no slides yet), and agree a due date for any draft that's missing. The "who does what" column follows the Nov 17 plan, adjusted for Dhamajarinee being out and AIS keeping Dec 21. If this runs long, we take logistics and digital content to LINE.
+
+For each session, check:
+
+1. Does it fit the audience: age, English level, Thai translation time (roughly double), and devices and internet in the room?
+2. Do the segments add up to the time slot, with at least half the time spent on participants doing something?
+3. Do the hand-offs between speakers flow, without two people covering the same ground?
+4. What does each participant leave with: a pitch, a lesson plan, an action plan?
+5. Which slides need Thai, and who translates them by when?
+
+| Session and audience | Who does what | Slides now | Draft due |
+| --- | --- | --- | --- |
+| **Dec 14**, substitute session if confirmed: adults through the foundation that runs Sasin's canteen | Set once confirmed. Phil and Elissa are free; Pear hosts | None. The Schools deck was written for teenagers and needs adapting | Dec 7, if it goes ahead |
+| **Dec 15**, Wat Sa Kaeo School: students about 12–18, consecutive Thai translation | Pear hosts and tells the HER story; Chuck sets the challenge, problem finding and the close; Phil on capital beyond money; Elissa on her path; Lijie on AI and building; everyone coaches and judges. Emily lands that morning, so her talk moves to the afternoon or Dec 16 | Chuck: Schools deck (bilingual, Thai proofread pending). Others: none yet | Dec 7 |
+| **Dec 16**, Bangkok University: faculty, train-the-trainer | Chuck: venture-building approach; Pear: what works with Thai students; Phil: capital-formation exercise; Emily: how investors evaluate ventures; Lijie: applied AI (afternoon); Elissa: responsible AI; Chuck and Lijie close | Chuck: Bangkok University deck. Others: none yet | Dec 7 |
+| **Dec 18**, Thu Dau Mot University, Vietnam: students | Chuck; Lijie's part to confirm | Chuck: TDMU deck | Review only |
+| **Dec 20 AM**, AIS G3: 30 AIS Academy fellows | Lijie leads; joint opening and share-out with G4 | To confirm | Dec 7 |
+| **Dec 20 AM**, AIS G4: 30 school coding teachers | Chuck leads; joint opening and share-out with G3 | G4 deck (bilingual, Thai proofread pending) | Review only |
+| **Dec 20 PM**, Chulalongkorn E-Club (tentative): students | Chuck | Chulalongkorn deck | Review only, if confirmed |
+| **Dec 21**, AIS G1, two rounds of 40 managers, on Copilot | Chuck leads; Phil by Zoom, or Chuck covers his parts | G1 deck (co-taught with Phil) | Phil's segment by Dec 7, if he joins by Zoom |
+| **AIS G2**, staff (date to confirm), on Copilot | Lijie leads, with Pear | To confirm | Dec 7 |
+| **Dec 23**, Border Patrol Police School Foundation: officer-teachers, Thai translation | Chuck; Lijie's and Pear's parts to confirm | Border Patrol Police deck (bilingual, Thai proofread pending) | Review only |
+
+## 3. AIS logistics and admin (5 min)
 
 Confirm that AIS's side is settled, so the G1–G4 materials can be locked next week.
 
-- **Phil and G1:** where AIS landed on moving a session into Dec 14–16 (see the Dec 21 row above).
+- **Phil and G1:** AIS couldn't move a session into Dec 14–16. Settle Zoom or Chuck covering (see the Dec 21 row above), and what that changes in the G1 deck.
 - **Tools:** G1 and G2 run on Microsoft Copilot under AIS's IT policy; G3 and G4 use Claude. Confirm laptops, Copilot access and Wi‑Fi for each room.
 - **G2:** Lijie's AIS staff session isn't on the website schedule yet. Confirm its date and time.
 - **Co-branding:** all seven decks now carry the AIS Academy logo and colors. Should AIS see a sample before December?
 - **Quotation KLA-Q-001 and the sponsorship invoice:** any word from AIS on payment or withholding paperwork?
 
-## 3. Materials and impact surveys (15 min)
+## 4. Materials and impact surveys (10 min)
 
 The surveys are the most time-sensitive item here: on the Nov 11 timeline they should be finalized and printed during Nov 30–Dec 4.
 
@@ -61,14 +86,14 @@ Lijie's proposal: a few generic templates (one for students, one for trainers) u
 - Getting the "before" survey to participants Dec 7–11 (by link for Bangkok University and AIS).
 - Whether the Dec 14 group is surveyed at all, and how, given who the participants are.
 
-## 4. Logistics and guests (5 min)
+## 5. Logistics and guests (3 min)
 
 - **Phil's family:** Phil and Elissa land Dec 13; Emily lands the morning of Dec 15; all three leave on the Dec 17 redeye. Christina is 50/50. Pick sessions for Elissa and Emily: coaching teams on Dec 15 and helping at Bangkok University on Dec 16 fit their dates.
 - **Travel:** cars for Dec 14 and 15, flights to Vietnam (Dec 17) and Chiang Rai (Dec 22), hotels.
 - **On site:** interpreters for the Thai sessions, AV and adapters, photo consent (especially for students under 18 and the Dec 14 group).
 - **Hosts and dinners:** Pear's family dinner (Dec 16), Buddharaksa Foundation (Dec 20), AIS dinner (Dec 21). Who attends, and any gifts to bring.
 
-## 5. Digital content (5 min)
+## 6. Digital content (2 min)
 
 Plan the photos and video before each day, so we come home with the footage we need.
 
@@ -77,14 +102,14 @@ Plan the photos and video before each day, so we come home with the footage we n
 - Filming consent for students under 18 and for the Dec 14 group.
 - Where the footage goes: AIS, the Foundation website, social media.
 
-## 6. Wrap-up: decisions and owners (5 min)
+## 7. Wrap-up: decisions and owners (5 min)
 
 Fill in owners and dates in the meeting; the first column is what we need to walk out with.
 
 | Decision or action | Owner | Due |
 | --- | --- | --- |
 | Go or no-go on the Dec 14 session with the canteen foundation | Chuck, with Pin Pin | Dec 1 |
-| Phil's role in G1: moved session, Zoom, or Chuck covers | Pear, with AIS | Dec 2 |
+| Phil's role in G1: Zoom, or Chuck covers his parts | Chuck, with Phil | Dec 2 |
 | Chulalongkorn E-Club on Dec 20: confirm or drop | Pear | Dec 2 |
 | Thai proofread of the bilingual decks and reflection slides | Pear | |
 | Before-and-after survey templates (students, trainers) | Chuck, Lijie | |
@@ -95,10 +120,20 @@ Fill in owners and dates in the meeting; the first column is what we need to wal
 | Sessions for Elissa and Emily | Chuck, Pear | |
 | Website schedule updated | Chuck | |
 
-Dates are proposals to confirm in the meeting.
+Slide drafts for every segment that doesn't have one are due Dec 7, and Chuck and Lijie send feedback by Dec 9. Dates are proposals to confirm in the meeting.
 
 ## Before the meeting
 
+- **Everyone:** since we'll go through every session together, bring whatever slides or outlines you have for your parts, even rough ones.
 - **Chuck:** what Pin Pin has heard back from the foundation about Dec 14, and the latest survey drafts.
 - **Lijie:** G2 timing and anything the G3 session needs from AIS.
-- **Pear:** headcounts per site, AIS's answer on moving a session, where the Thai proofread stands, and Wat Sa Kaeo's answer on the surveys.
+- **Pear:** headcounts per site, where the Thai proofread stands, and Wat Sa Kaeo's answer on the surveys.
+
+## After the meeting
+
+**Chuck: send Phil a note.** He hasn't answered the Nov 17 plan for each person's role; his Nov 26 email only covered travel. Cover:
+
+- AIS couldn't move a session. Confirm the 15-minute Zoom segment for the G1 executive session from the Nov 17 plan, or that Chuck covers it, and check his time zone on Dec 21.
+- Dhamajarinee is out on Dec 14. Tell him what replaces it, and his and Elissa's part that day.
+- Roles for Elissa and Emily, now that Emily lands the morning of Dec 15.
+- The ask from Nov 17: a short outline or a few slides for each segment by Dec 7, so Pear can get them translated.
