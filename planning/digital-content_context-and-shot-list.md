@@ -42,7 +42,7 @@ Draft for Chuck, Lijie and Pear to edit. Add a day's shot list here before that 
 | Dec 14 | To be confirmed (possible session with the foundation that runs Sasin's canteen) | Depends on the group's consent: the canteen and the work, hands and screens, pitches. Phil and Elissa coaching. | |
 | Dec 15 | Wat Sa Kaeo School, Ang Thong | The drive and the temple school, students building and pitching, Emily coaching in the afternoon. | |
 | Dec 16 | Bangkok University (train-the-trainer) | Faculty as students; Phil's capital-formation segment; faculty planning how they'll teach it. | |
-| Dec 18 | Thu Dau Mot University, Vietnam | Campus, student teams, pitches. | |
+| Dec 18 to 19 | Vietnam: Tran Dai Nghia High School, Thu Dau Mot University, Wellspring high school | The talk and panel in front of 400 to 500 students, the university leaders doing group work, the Wellspring keynote and student activities. Ask each host before filming students. | |
 | Dec 20 | AIS G3 (fellows) and G4 (coding teachers), in parallel; Chulalongkorn E-Club (tentative) | Both rooms; the joint opening and joint share-out; AIS Academy branding; teachers testing assignments against AI. | |
 | Dec 21 | AIS G1 (management, two rounds) | Leaders in discussion, the leadership-experiment sprint, the one-page action plans (no names visible). Check with AIS what may be filmed. | |
 | Dec 23 | Border Patrol Police School Foundation, Chiang Rai | Officer-teachers as students, the setting, a short interview on how they'll use it with their students. | |

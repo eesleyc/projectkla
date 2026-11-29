@@ -5,15 +5,24 @@ They are kept out of the website by `.vercelignore`, so they are not served on
 projectkla.vercel.app or the sites that point to it. Anyone who can see this
 GitHub repository can still download them.
 
+Updated November 28, 2026, after the planning meeting with Pear. The shared
+Google Drive "Decks" folder has one subfolder per day; put each day's decks there
+at least two days before the session.
+
 | Date | Session | Deck |
 |---|---|---|
-| Dec 14 and 15 | Dhamajarinee Witthaya School; Wat Sa Kaeo School | `Eesley_Schools_Dec14-15_bilingual.pptx` |
-| Dec 16 | Bangkok University, venture building and applied AI | `Eesley_BangkokUniversity_Dec16.pptx` |
-| Dec 18 | Thu Dau Mot University (TDMU), Vietnam | `Eesley_TDMU_Vietnam_Dec18.pptx` |
-| Dec 20 | AIS Open Workshop, school coding teachers (G4) | `Eesley_G4_AIS_CodingTeachers_Dec20_bilingual.pptx` |
-| Dec 20 | Chulalongkorn Entrepreneurship Club (tentative) | `Eesley_Chulalongkorn_EClub_Dec20.pptx` |
-| Dec 21 | AIS management workshop (G1) | `Eesley_Wickham_G1_AIS_Executives_Dec21.pptx` |
-| Dec 23 | Border Patrol Police School Foundation | `Eesley_BorderPatrolPolice_Dec23_bilingual.pptx` |
+| Dec 14 | Workshop for formerly incarcerated participants (via Sasin), 9:00 to 12:00 | `Eesley_SkillToBusiness_Dec14_bilingual.pptx` (draft; Elissa's segment is a placeholder) |
+| Dec 15 | Wat Sa Kaeo School, teacher train-the-trainer, 10:00 to 12:00 | `Eesley_WatSaKaeo_Teachers_Dec15_bilingual.pptx` (draft; Lijie's and Phil's segments are placeholders; the old student deck is in `superseded/`) |
+| Dec 16 | Bangkok University, 55 faculty in eight groups | `Eesley_BangkokUniversity_Dec16.pptx` |
+| Dec 18 AM | Tran Dai Nghia High School, Ho Chi Minh City: talk and panel for 400 to 500 students | No deck yet |
+| Dec 18 PM | Thu Dau Mot University (TDMU): 40 to 50 deans and department heads, with the president | `Eesley_TDMU_Vietnam_Dec18.pptx` was written as a three-hour student workshop and no longer fits |
+| Dec 19 AM | Wellspring high school: keynote at the talent program launch, with student activities | No deck yet |
+| Dec 20 | AIS G4, school coding teachers (G3, the fellows, is Lijie's deck) | `Eesley_G4_AIS_CodingTeachers_Dec20_bilingual.pptx` |
+| Dec 21 | AIS G1 management workshop, two rounds | `Eesley_Wickham_G1_AIS_Executives_Dec21.pptx` |
+| Dec 23 | Border Patrol Police School Foundation, 9:00 to 12:00 | `Eesley_BorderPatrolPolice_Dec23_bilingual.pptx` (needs restructuring: Chuck on venture building, Lijie on AI building, Pear on design thinking) |
 
-Pear: the Thai on the bilingual decks and the new reflection slides still needs
+Dropped: AIS G2 (staff) and the Chulalongkorn Entrepreneurship Club session.
+The Chulalongkorn deck and the Dec 14-15 student deck are in `superseded/`.
+
+Pear: the Thai on the bilingual decks and the reflection slides still needs
 your proofread. Speaker notes are in each slide's notes pane.

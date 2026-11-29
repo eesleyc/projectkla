@@ -18,13 +18,13 @@ Walk the published [schedule](https://www.zhoueesleyfoundation.com/programs/bang
 | Mon Dec 14 | ~~Dhamajarinee Witthaya School~~ (out: midterms) | Possible substitute: a session for formerly incarcerated people through the foundation that runs Sasin's canteen (via Pin Pin). Who leads the contact, the format and length, the venue, Thai interpretation. Phil and Elissa need a role that day (Emily arrives Dec 15), in the substitute session or something else that keeps them busy. |
 | Tue Dec 15 | Wat Sa Kaeo School, Ang Thong | Still confirmed? Departure time for the 1.5-hour drive, headcount, grades. Emily lands that morning and can join in the afternoon. |
 | Wed Dec 16 | Bangkok University (venture building AM, applied AI PM); Pear's family dinner | Phil's morning segment on capital formation; faculty headcount; room and AV. |
-| Thu Dec 17 | Chuck and Lijie fly to Vietnam (Pear stays in Bangkok); Phil's family leaves on the redeye | Flight times. |
-| Fri Dec 18 | Thu Dau Mot University, Vietnam | Chuck and Lijie only; nothing for Pear. |
-| Sat Dec 19 | Fly back to Bangkok; possible evening house party at Pin Pin's | Arrival time, and whether it leaves time for the party. |
+| Thu Dec 17 | Chuck and Lijie fly to Ho Chi Minh City, arriving in the afternoon (Pear stays in Bangkok); Phil's family leaves on the redeye | TDMU's international office books the flights, visas, hotel and local transport. We asked for a flight that isn't early in the morning. |
+| Fri Dec 18 | Vietnam. AM: Tran Dai Nghia High School, a talk and panel for 400 to 500 students. PM: Thu Dau Mot University (TDMU), 40 to 50 deans and department heads with the president | Chuck and Lijie only; nothing for Pear. The hosts will send the timing of each session. |
+| Sat Dec 19 | Vietnam. AM: Wellspring high school, keynote at the launch of its talent program. PM: fly back to Bangkok; possible evening house party at Pin Pin's | We asked for an afternoon flight back, to rest before Dec 20. Check whether the arrival time leaves room for the party. |
 | Sun Dec 20 | G3 (30 AIS Academy fellows) and G4 (30 coding teachers) in parallel, AM; Chulalongkorn E-Club (tentative), PM; Buddharaksa Foundation, evening | Confirm or drop Chulalongkorn. Venue, start time and room setup for G3/G4. |
 | Mon Dec 21 | G1 rounds 1 and 2 (40 managers each); AIS dinner | AIS can't move the session, so Phil won't be there in person. Plan: Phil joins by Zoom for a short segment (about 15 minutes plus questions); check his time zone that day. Chuck covers his parts if he can't. |
 | Tue Dec 22 | Fly to Chiang Rai | Flights and hotel booked? |
-| Wed Dec 23 | Border Patrol Police School Foundation; fly back | Headcount, interpretation, departure time. |
+| Wed Dec 23 | Border Patrol Police School Foundation; fly back | Headcount and departure time. No interpreter needed: the officers teach in English. |
 | Thu Dec 24 | Fly out of Bangkok | |
 
 After the meeting, update the website schedule for Dec 14 and the Chulalongkorn slot.
@@ -46,13 +46,13 @@ For each session, check:
 | **Dec 14**, substitute session if confirmed: adults through the foundation that runs Sasin's canteen | Phil and Elissa both get real parts: Phil on capital beyond money suits adults, and Elissa could cover her path or responsible AI. Pear hosts; the rest is set once confirmed. If the session falls through, plan something else for Phil and Elissa that day | None. The Schools deck was written for teenagers and needs adapting | Dec 7, if it goes ahead |
 | **Dec 15**, Wat Sa Kaeo School: students about 12–18, consecutive Thai translation | Pear hosts and tells the HER story; Chuck sets the challenge, problem finding and the close; Phil on capital beyond money; Elissa on her path; Lijie on AI and building; everyone coaches and judges. Emily lands that morning, so her talk moves to the afternoon or Dec 16 | Chuck: Schools deck (bilingual, Thai proofread pending). Others: none yet | Dec 7 |
 | **Dec 16**, Bangkok University: faculty, train-the-trainer | Chuck: venture-building approach; Pear: what works with Thai students; Phil: capital-formation exercise; Emily: how investors evaluate ventures; Lijie: applied AI (afternoon); Elissa: responsible AI; Chuck and Lijie close | Chuck: Bangkok University deck. Others: none yet | Dec 7 |
-| **Dec 18**, Thu Dau Mot University, Vietnam: students | Chuck; Lijie's part to confirm | Chuck: TDMU deck | Review only |
+| **Dec 18 to 19**, Vietnam: Tran Dai Nghia High School (400 to 500 students, under 18), TDMU (40 to 50 deans and department heads, with the president), Wellspring high school (talent program launch) | Tran Dai Nghia: Chuck gives a talk, then a panel with Lijie and a Vietnamese scholar. TDMU: Chuck speaks for 10 minutes at most, then an interactive workshop with group work. Wellspring: Chuck gives the keynote, with hands-on activities for the students | None that fit. The TDMU deck was written as a three-hour student workshop; three new talks are needed | After the hosts send the session timings |
 | **Dec 20 AM**, AIS G3: 30 AIS Academy fellows | Lijie leads; joint opening and share-out with G4 | To confirm | Dec 7 |
 | **Dec 20 AM**, AIS G4: 30 school coding teachers | Chuck leads; joint opening and share-out with G3 | G4 deck (bilingual, Thai proofread pending) | Review only |
 | **Dec 20 PM**, Chulalongkorn E-Club (tentative): students | Chuck | Chulalongkorn deck | Review only, if confirmed |
 | **Dec 21**, AIS G1, two rounds of 40 managers, on Copilot | Chuck leads; Phil joins by Zoom for a short segment (Chuck covers if he can't) | G1 deck (co-taught with Phil) | Phil's segment by Dec 7, if he joins by Zoom |
 | **AIS G2**, staff (date to confirm), on Copilot | Lijie leads, with Pear | To confirm | Dec 7 |
-| **Dec 23**, Border Patrol Police School Foundation: officer-teachers, Thai translation | Chuck; Lijie's and Pear's parts to confirm | Border Patrol Police deck (bilingual, Thai proofread pending) | Review only |
+| **Dec 23**, Border Patrol Police School Foundation: officer-teachers, in English (no interpretation) | Chuck; Lijie's and Pear's parts to confirm | Border Patrol Police deck (bilingual, Thai proofread pending) | Review only |
 
 ## 3. AIS logistics and admin (5 min)
 
