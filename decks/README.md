@@ -14,9 +14,9 @@ at least two days before the session.
 | Dec 14 | Workshop for formerly incarcerated participants (via Sasin), 9:00 to 12:00 | `Eesley_SkillToBusiness_Dec14_bilingual.pptx` (draft; Elissa's segment is a placeholder) |
 | Dec 15 | Wat Sa Kaeo School, teacher train-the-trainer, 10:00 to 12:00 | `Eesley_WatSaKaeo_Teachers_Dec15_bilingual.pptx` (draft; Lijie's and Phil's segments are placeholders; the old student deck is in `superseded/`) |
 | Dec 16 | Bangkok University, 55 faculty in eight groups | `Eesley_BangkokUniversity_Dec16.pptx` |
-| Dec 18 AM | Tran Dai Nghia High School, Ho Chi Minh City: talk and panel for 400 to 500 students | No deck yet |
-| Dec 18 PM | Thu Dau Mot University (TDMU): 40 to 50 deans and department heads, with the president | `Eesley_TDMU_Vietnam_Dec18.pptx` was written as a three-hour student workshop and no longer fits |
-| Dec 19 AM | Wellspring high school: keynote at the talent program launch, with student activities | No deck yet |
+| Dec 18 AM | Tran Dai Nghia High School, Ho Chi Minh City: talk and panel for 400 to 500 students | `Eesley_TranDaiNghia_HighSchool_Dec18_placeholder.pptx` (placeholder until the hosts send timings) |
+| Dec 18 PM | Thu Dau Mot University (TDMU): 40 to 50 deans and department heads, with the president | `Eesley_TDMU_Leaders_Dec18_placeholder.pptx` (placeholder; the three-hour student deck `Eesley_TDMU_Vietnam_Dec18.pptx` is kept as its source) |
+| Dec 19 AM | Wellspring high school: keynote at the talent program launch, with student activities | `Eesley_Wellspring_Keynote_Dec19_placeholder.pptx` (placeholder until the hosts send timings) |
 | Dec 20 | AIS G4, school coding teachers (G3, the fellows, is Lijie's deck) | `Eesley_G4_AIS_CodingTeachers_Dec20_bilingual.pptx` |
 | Dec 21 | AIS G1 management workshop, two rounds | `Eesley_Wickham_G1_AIS_Executives_Dec21.pptx` |
 | Dec 23 | Border Patrol Police School Foundation, 9:00 to 12:00 | `Eesley_BorderPatrolPolice_Dec23_bilingual.pptx` (needs restructuring: Chuck on venture building, Lijie on AI building, Pear on design thinking) |
