@@ -39,7 +39,7 @@ Draft for Chuck, Lijie and Pear to edit. Add a day's shot list here before that 
 
 | Date | Session | Shots specific to the day | Who films |
 | --- | --- | --- | --- |
-| Dec 14 | To be confirmed (possible session with the foundation that runs Sasin's canteen) | Depends on the group's consent: the canteen and the work, hands and screens, pitches. Phil and Elissa coaching. | |
+| Dec 14 | Tentative: workshop for ex-prisoners, through the foundation that works with Sasin | Depends on the group's consent: the canteen and the work, hands and screens, pitches. Phil and Elissa coaching. | |
 | Dec 15 | Wat Sa Kaeo School, Ang Thong | The drive and the temple school, students building and pitching, Emily coaching in the afternoon. | |
 | Dec 16 | Bangkok University (train-the-trainer) | Faculty as students; Phil's capital-formation segment; faculty planning how they'll teach it. | |
 | Dec 18 to 19 | Vietnam: Tran Dai Nghia High School, Thu Dau Mot University, Wellspring high school | The talk and panel in front of 400 to 500 students, the university leaders doing group work, the Wellspring keynote and student activities. Ask each host before filming students. | |
