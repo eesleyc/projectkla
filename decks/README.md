@@ -11,7 +11,7 @@ at least two days before the session.
 
 | Date | Session | Deck |
 |---|---|---|
-| Dec 14 | Workshop for formerly incarcerated participants (via Sasin), 9:00 to 12:00 | `Eesley_SkillToBusiness_Dec14_bilingual.pptx` (draft; Elissa's segment is a placeholder) |
+| Dec 14 | Restart Academy ('Tung Ton Dee'), Thailand Institute of Justice, at Sasin: workshop for formerly incarcerated participants, 9:00 to 12:00 | `Eesley_SkillToBusiness_Dec14_bilingual.pptx` (draft; Elissa's segment is a placeholder) |
 | Dec 15 | Wat Sa Kaeo School, teacher train-the-trainer, 10:00 to 12:00 | `Eesley_WatSaKaeo_Teachers_Dec15_bilingual.pptx` (draft; Lijie's and Phil's segments are placeholders; the old student deck is in `superseded/`) |
 | Dec 16 | Bangkok University, 55 faculty in eight groups | `Eesley_BangkokUniversity_Dec16.pptx` |
 | Dec 18 AM | Tran Dai Nghia High School, Ho Chi Minh City: talk and panel for 400 to 500 students | `Eesley_TranDaiNghia_HighSchool_Dec18_placeholder.pptx` (placeholder until the hosts send timings) |
