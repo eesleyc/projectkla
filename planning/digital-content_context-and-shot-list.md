@@ -18,7 +18,6 @@ Draft for Chuck, Lijie and Pear to edit. Add a day's shot list here before that 
 **Rules for every day**
 
 - Film and photograph only people who have agreed. For students under 18, follow the school's consent process; if a student has not agreed, keep their face out of frame.
-- For the Dec 14 group, ask before filming anyone, and default to hands, screens and the room rather than faces.
 - Never film survey sheets, ID codes or a screen showing personal data.
 - The person filming is not the person teaching or running the surveys.
 - Shoot horizontal for the recap video and take a few vertical clips for social.
@@ -39,7 +38,7 @@ Draft for Chuck, Lijie and Pear to edit. Add a day's shot list here before that 
 
 | Date | Session | Shots specific to the day | Who films |
 | --- | --- | --- | --- |
-| Dec 14 | Restart Academy ('Tung Ton Dee'), Thailand Institute of Justice, at Sasin: workshop for ex-prisoners | Depends on the group's consent: the canteen and the work, hands and screens, pitches. Phil and Elissa coaching. | |
+| Dec 14, 6:00 pm | Social Impact Club monthly session | The room and the speaker setup, tables during the two exercises, a few members sharing their 30-day tests. Ask the organisers what may be filmed. | |
 | Dec 15 | Wat Sa Kaeo School, Ang Thong | The drive and the temple school, students building and pitching, Emily coaching in the afternoon. | |
 | Dec 16 | Bangkok University (train-the-trainer) | Faculty as students; Phil's capital-formation segment; faculty planning how they'll teach it. | |
 | Dec 18 to 19 | Vietnam: Tran Dai Nghia High School, Thu Dau Mot University, Wellspring high school | The talk and panel in front of 400 to 500 students, the university leaders doing group work, the Wellspring keynote and student activities. Ask each host before filming students. | |
