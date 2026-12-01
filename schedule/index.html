@@ -88,7 +88,7 @@ a { color:#24507E; } a:hover { color:#10233B; }
               <p style="margin:0; font-size:15px; line-height:1.65; color:#E8EEF5; white-space:pre-line;">{{ det.sub }}</p>
             </sc-if>
             <sc-if value="{{ det.url }}" hint-placeholder-val="{{ false }}">
-              <a href="{{ det.url }}" target="_blank" rel="noopener" style="align-self:flex-start; margin-top:6px; color:#FFFFFF; border:1.5px solid rgba(255,255,255,0.7); border-radius:999px; padding:12px 22px; font-size:12.5px; font-weight:700; letter-spacing:0.08em; text-decoration:none;" style-hover="background:rgba(255,255,255,0.12); color:#FFFFFF;">VISIT SCHOOL PAGE ↗</a>
+              <a href="{{ det.url }}" target="_blank" rel="noopener" style="align-self:flex-start; margin-top:6px; color:#FFFFFF; border:1.5px solid rgba(255,255,255,0.7); border-radius:999px; padding:12px 22px; font-size:12.5px; font-weight:700; letter-spacing:0.08em; text-decoration:none;" style-hover="background:rgba(255,255,255,0.12); color:#FFFFFF;">{{ det.cta }}</a>
             </sc-if>
           </div>
         </div>
@@ -140,9 +140,9 @@ class Component extends DCLogic {
       travel: { label: 'Travel', bg: '#EEF1F5', bar: '#9AA6B4', fg: '#33465C' }
     };
     const ev = {
-      14: { pm: ['Social Impact Club · 6:00 pm', 'pub', 'Bangkok\nStart small, test fast, at the monthly meeting of the Social Impact Club. Three linked parts: Chuck on finding the problem, Lijie and Pear on a first version with AI, Phil and Elissa on resources and responsibility.', 'https://socialimpactclub-th.netlify.app/'] },
+      14: { pm: ['Social Impact Club · 6:00 pm', 'pub', 'Bangkok\nStart small, test fast, at the monthly meeting of the Social Impact Club. Three linked parts: Chuck on finding the problem, Lijie and Pear on a first version with AI, Phil and Elissa on resources and responsibility.', 'https://socialimpactclub-th.netlify.app/', 'VISIT CLUB PAGE ↗'] },
       15: { am: ['Wat Sa Kaeo School', 'school', 'Ang Thong\nCo-ed temple school. 1.5 hrs drive.\nTrain-the-Trainer for teachers.', 'https://www.facebook.com/p/%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%AF-%E0%B8%88%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%AD%E0%B8%87-100064749697060/?locale=th_TH'], pm: ['Travel back to Bangkok', 'travel'] },
-      16: { am: ['Bangkok University · venture building', 'uni', 'Train-the-Trainer.'], pm: ['Bangkok University · applied AI', 'uni', 'Train-the-Trainer.'], eve: ['Pear\'s family dinner', 'dinner'] },
+      16: { am: ['Bangkok University · venture building', 'uni', 'Train-the-Trainer.'], pm: ['Bangkok University · applied AI', 'uni', 'Train-the-Trainer.'], eve: ['Group Dinner', 'dinner', 'Thai seafood or Chinese.'] },
       18: { am: ['Trần Đại Nghĩa High School', 'school', 'Ho Chi Minh City, Vietnam\nTalk and panel discussion with students.'], pm: ['Thu Dau Mot University (TDMU)', 'uni', 'Ho Chi Minh City, Vietnam\nWorkshop with university leaders and department heads.'] },
       19: { am: ['Wellspring International Bilingual School', 'school', 'Ho Chi Minh City, Vietnam\nKeynote at the launch of the school\'s talent program.'], pm: ['Fly back to Bangkok', 'travel'] },
       20: { am: [['G3 · 30 fellows', 'pub', 'For 30 AIS Academy fellows.\nRuns in parallel with G4.'], ['G4 · 30 coding teachers', 'pub', 'For 30 AIS Academy school coding teachers.\nRuns in parallel with G3.']], eve: ['Buddharaksa Foundation', 'dinner'] },
@@ -229,7 +229,7 @@ class Component extends DCLogic {
         : { background: 'transparent', color: '#33465C', border: 'none', borderRadius: 999, padding: '11px 22px', fontFamily: 'inherit', fontSize: 14, fontWeight: 400, whiteSpace: 'nowrap', cursor: 'pointer' } })),
       otherWeek: () => this.setState({ week: wk ? 0 : 1 }),
       otherWeekLabel: wk ? '← WEEK 1' : 'WEEK 2 →',
-      det: { kind: pk.label.toUpperCase(), dot: { width: 9, height: 9, borderRadius: 999, background: pk.bar, display: 'inline-block' }, when: DOWL[dowOf(+pn)] + ', Dec ' + pn + ' · ' + SL[ps], title: pe[0], sub: pe[2] || '', url: pe[3] || '' },
+      det: { kind: pk.label.toUpperCase(), dot: { width: 9, height: 9, borderRadius: 999, background: pk.bar, display: 'inline-block' }, when: DOWL[dowOf(+pn)] + ', Dec ' + pn + ' · ' + SL[ps], title: pe[0], sub: pe[2] || '', url: pe[3] || '', cta: pe[4] || 'VISIT SCHOOL PAGE ↗' },
       variants: variants.map(v => ({ label: v, sel: () => this.setState({ variant: v }), style: { width: 36, height: 36, borderRadius: 999, border: 'none', fontFamily: 'inherit', fontSize: 13, fontWeight: 700, cursor: 'pointer', background: v === variant ? '#FFFFFF' : 'transparent', color: v === variant ? '#10233B' : '#E8EEF5' } }))
     };
   }
