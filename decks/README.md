@@ -11,7 +11,7 @@ at least two days before the session.
 
 | Date | Session | Deck |
 |---|---|---|
-| Dec 14, 6:00 pm | Social Impact Club monthly session: about 40 people from foundations, social enterprises, companies and universities | `Eesley_SocialImpactClub_Dec14.pptx` (draft, English; length and venue to confirm) |
+| Dec 14, 6:00 pm | Social Impact Club monthly session: about 40 people from foundations, social enterprises, companies and universities | `Eesley_SocialImpactClub_Dec14.pptx` (draft, English, three linked parts: Chuck, then Lijie and Pear, then Phil and Elissa; their parts are drafts for them to adapt; length and venue to confirm) |
 | Dec 15 | Wat Sa Kaeo School, teacher train-the-trainer, 10:00 to 12:00 | `Eesley_WatSaKaeo_Teachers_Dec15_bilingual.pptx` (draft; Lijie's and Phil's segments are placeholders; the old student deck is in `superseded/`) |
 | Dec 16 | Bangkok University, 55 faculty in eight groups | `Eesley_BangkokUniversity_Dec16.pptx` |
 | Dec 18 AM | Tran Dai Nghia High School, Ho Chi Minh City: talk and panel for 400 to 500 students | `Eesley_TranDaiNghia_HighSchool_Dec18_placeholder.pptx` (placeholder until the hosts send timings) |
