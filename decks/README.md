@@ -24,5 +24,7 @@ at least two days before the session.
 Dropped: AIS G2 (staff) and the Chulalongkorn Entrepreneurship Club session.
 The Chulalongkorn deck, the Dec 14-15 student deck and the Restart Academy deck (`Eesley_SkillToBusiness_Dec14_bilingual.pptx`, replaced when Dec 14 became the Social Impact Club) are in `superseded/`.
 
+The three Vietnam decks (Dinh Thien Ly, TDMU talk, Wellspring) have a first-draft Vietnamese line under each English line, added Dec 9; VNLI should check it before the slides are final.
+
 Pear: the Thai on the bilingual decks and the reflection slides still needs
 your proofread. Speaker notes are in each slide's notes pane.
